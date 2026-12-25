@@ -1,0 +1,363 @@
+{
+  "reference_year": 2026,
+  "dataset_rows_raw": 4340,
+  "dataset_rows_clean": 3577,
+  "train_rows": 2861,
+  "test_rows": 716,
+  "metrics": {
+    "r2_score": 0.7336,
+    "mae": 110912.06,
+    "rmse": 292948.64
+  },
+  "options": {
+    "brands": [
+      "Ambassador",
+      "Audi",
+      "BMW",
+      "Chevrolet",
+      "Daewoo",
+      "Datsun",
+      "Fiat",
+      "Force",
+      "Ford",
+      "Honda",
+      "Hyundai",
+      "Isuzu",
+      "Jaguar",
+      "Jeep",
+      "Kia",
+      "Land",
+      "MG",
+      "Mahindra",
+      "Maruti",
+      "Mercedes-Benz",
+      "Mitsubishi",
+      "Nissan",
+      "OpelCorsa",
+      "Renault",
+      "Skoda",
+      "Tata",
+      "Toyota",
+      "Volkswagen",
+      "Volvo"
+    ],
+    "brand_models": {
+      "Ambassador": [
+        "CLASSIC",
+        "Classic",
+        "Grand"
+      ],
+      "Audi": [
+        "A4",
+        "A5",
+        "A6",
+        "A8",
+        "Q3",
+        "Q5",
+        "Q7",
+        "RS7"
+      ],
+      "BMW": [
+        "3",
+        "5",
+        "7",
+        "X1",
+        "X5"
+      ],
+      "Chevrolet": [
+        "Aveo",
+        "Beat",
+        "Captiva",
+        "Cruze",
+        "Enjoy",
+        "Optra",
+        "Sail",
+        "Spark",
+        "Tavera"
+      ],
+      "Daewoo": [
+        "Matiz"
+      ],
+      "Datsun": [
+        "GO",
+        "RediGO",
+        "redi-GO"
+      ],
+      "Fiat": [
+        "500",
+        "Avventura",
+        "Grande",
+        "Linea",
+        "Palio",
+        "Punto"
+      ],
+      "Force": [
+        "One"
+      ],
+      "Ford": [
+        "Aspire",
+        "Classic",
+        "EcoSport",
+        "Ecosport",
+        "Endeavour",
+        "Fiesta",
+        "Figo",
+        "Freestyle",
+        "Fusion",
+        "Ikon"
+      ],
+      "Honda": [
+        "Accord",
+        "Amaze",
+        "BR-V",
+        "BRV",
+        "Brio",
+        "CR-V",
+        "City",
+        "Civic",
+        "Jazz",
+        "Mobilio",
+        "WR-V"
+      ],
+      "Hyundai": [
+        "Accent",
+        "Creta",
+        "EON",
+        "Elantra",
+        "Elite",
+        "Getz",
+        "Grand",
+        "Santa",
+        "Santro",
+        "Sonata",
+        "Tucson",
+        "Venue",
+        "Verna",
+        "Xcent",
+        "i10",
+        "i20"
+      ],
+      "Isuzu": [
+        "D-Max"
+      ],
+      "Jaguar": [
+        "XF",
+        "XJ"
+      ],
+      "Jeep": [
+        "Compass"
+      ],
+      "Kia": [
+        "Seltos"
+      ],
+      "Land": [
+        "Rover"
+      ],
+      "MG": [
+        "Hector"
+      ],
+      "Mahindra": [
+        "Alturas",
+        "Bolero",
+        "Ingenio",
+        "Jeep",
+        "KUV",
+        "Marazzo",
+        "NuvoSport",
+        "Quanto",
+        "Renault",
+        "Scorpio",
+        "Supro",
+        "TUV",
+        "Thar",
+        "Verito",
+        "XUV300",
+        "XUV500",
+        "Xylo"
+      ],
+      "Maruti": [
+        "800",
+        "A-Star",
+        "Alto",
+        "Baleno",
+        "Celerio",
+        "Ciaz",
+        "Eeco",
+        "Ertiga",
+        "Esteem",
+        "Estilo",
+        "Grand",
+        "Gypsy",
+        "Ignis",
+        "Omni",
+        "Ritz",
+        "S-Cross",
+        "S-Presso",
+        "SX4",
+        "Swift",
+        "Vitara",
+        "Wagon",
+        "Zen"
+      ],
+      "Mercedes-Benz": [
+        "B",
+        "C-Class",
+        "E-Class",
+        "GL-Class",
+        "GLS",
+        "M-Class",
+        "New",
+        "S-Class"
+      ],
+      "Mitsubishi": [
+        "Montero",
+        "Outlander",
+        "Pajero"
+      ],
+      "Nissan": [
+        "Evalia",
+        "Kicks",
+        "Micra",
+        "Sunny",
+        "Terrano",
+        "X-Trail"
+      ],
+      "OpelCorsa": [
+        "1.4",
+        "1.6Gls"
+      ],
+      "Renault": [
+        "Captur",
+        "Duster",
+        "Fluence",
+        "KWID",
+        "Koleos",
+        "Lodgy",
+        "Pulse",
+        "Scala",
+        "Triber"
+      ],
+      "Skoda": [
+        "Fabia",
+        "Laura",
+        "Octavia",
+        "Rapid",
+        "Superb",
+        "Yeti"
+      ],
+      "Tata": [
+        "Altroz",
+        "Aria",
+        "Bolt",
+        "Harrier",
+        "Hexa",
+        "Indica",
+        "Indigo",
+        "Manza",
+        "Nano",
+        "New",
+        "Nexon",
+        "Safari",
+        "Spacio",
+        "Sumo",
+        "Tiago",
+        "Tigor",
+        "Venture",
+        "Winger",
+        "Xenon",
+        "Zest"
+      ],
+      "Toyota": [
+        "Camry",
+        "Corolla",
+        "Etios",
+        "Fortuner",
+        "Innova",
+        "Qualis",
+        "Yaris"
+      ],
+      "Volkswagen": [
+        "Ameo",
+        "CrossPolo",
+        "Jetta",
+        "Passat",
+        "Polo",
+        "Vento"
+      ],
+      "Volvo": [
+        "V40",
+        "XC",
+        "XC60"
+      ]
+    },
+    "fuels": [
+      "CNG",
+      "Diesel",
+      "Electric",
+      "LPG",
+      "Petrol"
+    ],
+    "seller_types": [
+      "Dealer",
+      "Individual",
+      "Trustmark Dealer"
+    ],
+    "transmissions": [
+      "Automatic",
+      "Manual"
+    ],
+    "owners": [
+      "First Owner",
+      "Second Owner",
+      "Third Owner",
+      "Fourth & Above Owner",
+      "Test Drive Car"
+    ],
+    "year_min": 1992,
+    "year_max": 2020,
+    "km_min": 1,
+    "km_max": 806599
+  },
+  "top_features": [
+    {
+      "feature": "car_age",
+      "importance": 0.5168
+    },
+    {
+      "feature": "fuel_Diesel",
+      "importance": 0.0948
+    },
+    {
+      "feature": "transmission_Manual",
+      "importance": 0.0557
+    },
+    {
+      "feature": "transmission_Automatic",
+      "importance": 0.0414
+    },
+    {
+      "feature": "brand_Tata",
+      "importance": 0.0291
+    },
+    {
+      "feature": "brand_Toyota",
+      "importance": 0.0237
+    },
+    {
+      "feature": "model_Alto",
+      "importance": 0.0161
+    },
+    {
+      "feature": "km_driven",
+      "importance": 0.016
+    },
+    {
+      "feature": "model_Nano",
+      "importance": 0.0145
+    },
+    {
+      "feature": "brand_Chevrolet",
+      "importance": 0.0077
+    }
+  ]
+}
